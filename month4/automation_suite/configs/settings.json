@@ -1,0 +1,71 @@
+{
+    "file_organizer": {
+        "watch_path": "C:\\Users\\ADMIN\\Downloads",
+        "organized_path": "C:\\Users\\ADMIN\\OrganizedFiles",
+        "categories": {
+            "Documents": [
+                ".pdf",
+                ".doc",
+                ".docx",
+                ".txt",
+                ".xlsx",
+                ".pptx"
+            ],
+            "Images": [
+                ".jpg",
+                ".jpeg",
+                ".png",
+                ".gif",
+                ".bmp",
+                ".svg"
+            ],
+            "Videos": [
+                ".mp4",
+                ".avi",
+                ".mov",
+                ".wmv",
+                ".flv"
+            ],
+            "Music": [
+                ".mp3",
+                ".wav",
+                ".aac",
+                ".flac"
+            ],
+            "Archives": [
+                ".zip",
+                ".rar",
+                ".7z",
+                ".tar",
+                ".gz"
+            ],
+            "Code": [
+                ".py",
+                ".js",
+                ".html",
+                ".css",
+                ".java",
+                ".cpp"
+            ]
+        }
+    },
+    "web_scraper": {
+        "user_agents": [
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36"
+        ],
+        "proxies": []
+    },
+    "email_automation": {
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "sender_email": "",
+        "app_password": ""
+    },
+    "system_monitor": {
+        "cpu_threshold": 80,
+        "memory_threshold": 80,
+        "disk_threshold": 90,
+        "check_interval": 60
+    }
+}

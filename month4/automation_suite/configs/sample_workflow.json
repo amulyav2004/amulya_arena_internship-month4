@@ -1,0 +1,25 @@
+{
+    "name": "Daily Cleanup and Report",
+    "steps": [
+        {
+            "module": "file_organizer",
+            "action": "scan_and_organize",
+            "params": {
+                "watch_path": "C:/Users/ADMIN/Downloads"
+            }
+        },
+        {
+            "module": "system_monitor",
+            "action": "get_system_stats",
+            "params": {}
+        },
+        {
+            "module": "web_scraper",
+            "action": "scrape_headlines",
+            "params": {
+                "url": "https://blog.python.org/",
+                "headline_selector": "h3.post-title a"
+            }
+        }
+    ]
+}
